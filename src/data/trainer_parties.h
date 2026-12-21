@@ -3496,18 +3496,27 @@ const struct TrainerMonItemCustomMoves gTrainerParty_Drake[] = {
     }
 };
 
-const struct TrainerMonNoItemCustomMoves gTrainerParty_Roxanne[] = {
+const struct TrainerMonItemCustomMoves gTrainerParty_Roxanne[] = {
     {
 	.iv = 150,
 	.level = 14,
 	.species = SPECIES_GEODUDE,
+	    .heldItem = ITEM_NONE,
+        .moves = MOVE_TACKLE, MOVE_DEFENSE_CURL, MOVE_ROCK_THROW, MOVE_ROCK_TOMB
+    },
+	{
+	.iv = 150,
+	.level = 14,
+	.species = SPECIES_GEODUDE,
+	    .heldItem = ITEM_NONE,
         .moves = MOVE_TACKLE, MOVE_DEFENSE_CURL, MOVE_ROCK_THROW, MOVE_ROCK_TOMB
     },
     {
 	.iv = 200,
 	.level = 15,
 	.species = SPECIES_NOSEPASS,
-        .moves = MOVE_TACKLE, MOVE_HARDEN, MOVE_ROCK_THROW, MOVE_ROCK_TOMB
+	    .heldItem = ITEM_SITRUS_BERRY,
+        .moves = MOVE_BLOCK, MOVE_HARDEN, MOVE_TACKLE, MOVE_ROCK_TOMB
     }
 };
 
