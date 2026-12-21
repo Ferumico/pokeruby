@@ -186,10 +186,10 @@ const struct BattleMove gBattleMoves[] = {
     },
 
     [MOVE_CUT] = {
-        .effect = EFFECT_HIT,
-        .power = 50,
+        .effect = EFFECT_ALWAYS_HIT,
+        .power = 60,
         .type = TYPE_NORMAL,
-        .accuracy = 95,
+        .accuracy = 0,
         .pp = 30,
         .secondaryEffectChance = 0,
         .target = TARGET_SELECTED_POKEMON,
