@@ -3811,9 +3811,9 @@ const struct BattleMove gBattleMoves[] = {
 
     [MOVE_ROCK_TOMB] = {
         .effect = EFFECT_SPEED_DOWN_HIT,
-        .power = 50,
+        .power = 60,
         .type = TYPE_ROCK,
-        .accuracy = 80,
+        .accuracy = 95,
         .pp = 10,
         .secondaryEffectChance = 100,
         .target = TARGET_SELECTED_POKEMON,
