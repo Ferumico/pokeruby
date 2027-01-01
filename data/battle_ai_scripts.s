@@ -944,7 +944,7 @@ AI_CV_DefenseUp_PhysicalTypes: @ 81DAD07
 	.byte TYPE_FLYING
 	.byte TYPE_ROCK
 	.byte TYPE_BUG
-	.byte TYPE_GHOST
+	.byte TYPE_DARK
 	.byte TYPE_STEEL
 	.byte -1
 
@@ -1024,7 +1024,7 @@ AI_CV_SpDefUp_PhysicalTypes: @ 81DADBE
 	.byte TYPE_FLYING
 	.byte TYPE_ROCK
 	.byte TYPE_BUG
-	.byte TYPE_GHOST
+	.byte TYPE_DARK
 	.byte TYPE_STEEL
 	.byte -1
 
@@ -1207,7 +1207,7 @@ AI_CV_SpAtkDown_SpecialTypeList: @ 81DAF96
 	.byte TYPE_PSYCHIC
 	.byte TYPE_ICE
 	.byte TYPE_DRAGON
-	.byte TYPE_DARK
+	.byte TYPE_GHOST
 	.byte -1
 
 AI_CV_SpDefDown: @ 81DAF9F
@@ -1447,7 +1447,7 @@ AI_CV_LightScreen_SpecialTypeList: @ 81DB269
 	.byte TYPE_PSYCHIC
 	.byte TYPE_ICE
 	.byte TYPE_DRAGON
-	.byte TYPE_DARK
+	.byte TYPE_GHOST
 	.byte -1
 
 AI_CV_Rest: @ 81DB272
@@ -1563,7 +1563,7 @@ AI_CV_Reflect_PhysicalTypeList: @ 81DB38A
 	.byte TYPE_GROUND
 	.byte TYPE_ROCK
 	.byte TYPE_BUG
-	.byte TYPE_GHOST
+	.byte TYPE_DARK
 	.byte TYPE_STEEL
 	.byte -1
 
@@ -1735,7 +1735,7 @@ AI_CV_Counter_PhysicalTypeList: @ 81DB559
 	.byte TYPE_GROUND
 	.byte TYPE_ROCK
 	.byte TYPE_BUG
-	.byte TYPE_GHOST
+	.byte TYPE_DARK
 	.byte TYPE_STEEL
 	.byte -1
 
@@ -2238,7 +2238,7 @@ AI_CV_MirrorCoat_SpecialTypeList: @ 81DBA64
 	.byte TYPE_PSYCHIC
 	.byte TYPE_ICE
 	.byte TYPE_DRAGON
-	.byte TYPE_DARK
+	.byte TYPE_GHOST
 	.byte -1
 
 AI_CV_ChargeUpMove: @ 81DBA6D
