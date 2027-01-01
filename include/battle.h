@@ -497,8 +497,8 @@ struct UnusedControllerStruct
         typeArg = gBattleMoves[move].type;                  \
 }
 
-#define IS_TYPE_PHYSICAL(moveType)(moveType < TYPE_MYSTERY)
-#define IS_TYPE_SPECIAL(moveType)(moveType > TYPE_MYSTERY)
+#define IS_TYPE_PHYSICAL(moveType) (((moveType) < TYPE_MYSTERY && (moveType) != TYPE_GHOST) || (moveType) == TYPE_DARK)
+#define IS_TYPE_SPECIAL(moveType)  (((moveType) > TYPE_MYSTERY && (moveType) != TYPE_DARK)  || (moveType) == TYPE_GHOST)
 
 #define TARGET_TURN_DAMAGED (((gSpecialStatuses[gBattlerTarget].physicalDmg || gSpecialStatuses[gBattlerTarget].specialDmg)))
 
